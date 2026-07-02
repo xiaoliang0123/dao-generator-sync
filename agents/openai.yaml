@@ -1,0 +1,4 @@
+interface:
+  display_name: "DAO Generator Sync"
+  short_description: "Review and regenerate MyBatis DAO code"
+  default_prompt: "Use $dao-generator-sync to update generatorConfig.xml, ask for confirmation, and run mybatis-generator safely."
